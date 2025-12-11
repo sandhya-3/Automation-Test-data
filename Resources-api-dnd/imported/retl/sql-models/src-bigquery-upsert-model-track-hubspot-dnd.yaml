@@ -1,0 +1,19 @@
+version: "rudder/v0.1"
+kind: "retl-source-sql-model"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-bigquery-upsert-model-track-hubspot-dnd"
+            remote_id: "2rZQwEmlATsRanrhLpHJ7dnwr5o"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "src-bigquery-upsert-model-track-hubspot-dnd"
+spec:
+  account_id: "2rZQuy4zKx7h3KUl7LzGGIdWNx2"
+  description: ""
+  display_name: "Src_BigQuery_Upsert_Model_Track_Hubspot_DND"
+  enabled: true
+  id: "src-bigquery-upsert-model-track-hubspot-dnd"
+  primary_key: "user_id"
+  source_definition: "bigquery"
+  sql: "select * from `retl-405909.table_upsert.table_upsert_seeded_data`"

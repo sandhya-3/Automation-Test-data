@@ -1,0 +1,15 @@
+version: "rudder/v0.1"
+kind: "event-stream-source"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-js-snfk-dnd"
+            remote_id: "2sFGF9cOgHsHQAY5WG6182BImnr"
+        workspace_id: "2sD7RnZ9GYcSY3qXvUqirWmESM9"
+  name: "event-stream-source"
+spec:
+  enabled: true
+  id: "src-js-snfk-dnd"
+  name: "Src_JS_SNFK_DND"
+  type: "javascript"

@@ -1,0 +1,20 @@
+version: "rudder/v0.1"
+kind: "tp"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "test"
+            remote_id: "tp_30aInlrvZuFrA6OwykElQJtwcAI"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "test"
+spec:
+  display_name: "test"
+  id: "test"
+  rules:
+    - event:
+        $ref: "#/events/events/test"
+        allow_unplanned: false
+        identity_section: "properties"
+      id: "test-rule"
+      type: "event_rule"

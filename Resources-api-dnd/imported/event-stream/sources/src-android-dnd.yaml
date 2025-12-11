@@ -1,0 +1,15 @@
+version: "rudder/v0.1"
+kind: "event-stream-source"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-android-dnd"
+            remote_id: "2zEwRbCyU6oWUAny96bUojRYwwd"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "event-stream-source"
+spec:
+  enabled: true
+  id: "src-android-dnd"
+  name: "Src_Android_DND"
+  type: "android"

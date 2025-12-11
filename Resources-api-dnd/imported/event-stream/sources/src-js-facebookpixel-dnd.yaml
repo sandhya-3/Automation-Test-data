@@ -1,0 +1,15 @@
+version: "rudder/v0.1"
+kind: "event-stream-source"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-js-facebookpixel-dnd"
+            remote_id: "348wsJtg5UI4lJGkTtsxsV6VEuT"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "event-stream-source"
+spec:
+  enabled: true
+  id: "src-js-facebookpixel-dnd"
+  name: "Src_JS_FacebookPixel_DND"
+  type: "javascript"

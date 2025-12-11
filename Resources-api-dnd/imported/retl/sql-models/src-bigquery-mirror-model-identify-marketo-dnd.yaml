@@ -1,0 +1,19 @@
+version: "rudder/v0.1"
+kind: "retl-source-sql-model"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-bigquery-mirror-model-identify-marketo-dnd"
+            remote_id: "2rZQwRduXVOqe6Mtrw5ahhIILoa"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "src-bigquery-mirror-model-identify-marketo-dnd"
+spec:
+  account_id: "2rZQuy4zKx7h3KUl7LzGGIdWNx2"
+  description: ""
+  display_name: "Src_BigQuery_Mirror_Model_Identify_Marketo_DND"
+  enabled: true
+  id: "src-bigquery-mirror-model-identify-marketo-dnd"
+  primary_key: "id"
+  source_definition: "bigquery"
+  sql: "select * from `retl-405909.table_upsert.marketo_seeded_data`"

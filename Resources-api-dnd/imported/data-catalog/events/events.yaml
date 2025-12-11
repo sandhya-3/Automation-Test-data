@@ -1,0 +1,15 @@
+version: "rudder/v0.1"
+kind: "events"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "test"
+            remote_id: "ev_30aIkqInuFW8xWjIRfVkAItmBUL"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "events"
+spec:
+  events:
+    - event_type: "track"
+      id: "test"
+      name: "test"

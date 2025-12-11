@@ -1,0 +1,19 @@
+version: "rudder/v0.1"
+kind: "retl-source-sql-model"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-snowflake-model-braze-dnd"
+            remote_id: "2rZQvjc1CeKUiuDjZKtTs07ziKU"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "src-snowflake-model-braze-dnd"
+spec:
+  account_id: "33SURRiMcduofTG1SDgf0d73xeG"
+  description: "Test Model"
+  display_name: "Src_Snowflake_Model_Braze_DND"
+  enabled: true
+  id: "src-snowflake-model-braze-dnd"
+  primary_key: "USER_ID"
+  source_definition: "snowflake"
+  sql: "select * from Src_JS.TRACKS"

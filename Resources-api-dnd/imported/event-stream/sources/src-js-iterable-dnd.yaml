@@ -1,0 +1,15 @@
+version: "rudder/v0.1"
+kind: "event-stream-source"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-js-iterable-dnd"
+            remote_id: "34QGRuPChVRilgLNCCE5ysGC58B"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "event-stream-source"
+spec:
+  enabled: true
+  id: "src-js-iterable-dnd"
+  name: "Src_JS_Iterable_DND"
+  type: "javascript"

@@ -1,0 +1,15 @@
+version: "rudder/v0.1"
+kind: "event-stream-source"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "testjs"
+            remote_id: "2ydWyLBC4cGr5VuvWz6n0n18Trs"
+        workspace_id: "2sD7RnZ9GYcSY3qXvUqirWmESM9"
+  name: "event-stream-source"
+spec:
+  enabled: true
+  id: "testjs"
+  name: "testJS"
+  type: "javascript"

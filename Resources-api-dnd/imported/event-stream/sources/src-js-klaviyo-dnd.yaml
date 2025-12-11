@@ -1,0 +1,15 @@
+version: "rudder/v0.1"
+kind: "event-stream-source"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-js-klaviyo-dnd"
+            remote_id: "2wXG6diVp27hlPGc24jtwDvVIrp"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "event-stream-source"
+spec:
+  enabled: true
+  id: "src-js-klaviyo-dnd"
+  name: "Src_JS_Klaviyo_DND"
+  type: "javascript"

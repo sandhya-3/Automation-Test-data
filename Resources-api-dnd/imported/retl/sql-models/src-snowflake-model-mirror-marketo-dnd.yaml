@@ -1,0 +1,19 @@
+version: "rudder/v0.1"
+kind: "retl-source-sql-model"
+metadata:
+  import:
+    workspaces:
+      - resources:
+          - local_id: "src-snowflake-model-mirror-marketo-dnd"
+            remote_id: "2rlCqWNzDVHhcAdnRxK0N4iWK51"
+        workspace_id: "2rRVcKUVbdCN5D1OSpjz1h61CHz"
+  name: "src-snowflake-model-mirror-marketo-dnd"
+spec:
+  account_id: "2rZQupw0VgxRLIoeuBFgT7zBpAb"
+  description: "Test Model"
+  display_name: "Src_Snowflake_Model_Mirror_Marketo_DND"
+  enabled: true
+  id: "src-snowflake-model-mirror-marketo-dnd"
+  primary_key: "ID"
+  source_definition: "snowflake"
+  sql: "select * from Src_JS.MARKETO_LEADS"
